@@ -64,7 +64,7 @@
 <div align="center"><h3>Bibliothèque du jours 📙</h3>
 
 <!-- START_LIBRARY_SECTION -->
- **[Material-UI](https://mui.com/)**: Une bibliothèque de composants UI pour React avec le design Material.
+ **[Gulp](https://gulpjs.com/)**: Un toolkit pour l'automatisation des tâches de développement.
 <!-- END_LIBRARY_SECTION -->
 </div>
 
