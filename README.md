@@ -64,7 +64,7 @@
 <div align="center"><h3>Bibliothèque du jours 📙</h3>
 
 <!-- START_LIBRARY_SECTION -->
- **[Gulp](https://gulpjs.com/)**: Un toolkit pour l'automatisation des tâches de développement.
+ **[AG Grid](https://www.ag-grid.com/angular-data-grid/)**: Composant de grille avancé
 <!-- END_LIBRARY_SECTION -->
 </div>
 
