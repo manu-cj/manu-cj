@@ -64,7 +64,7 @@
 <div align="center"><h3>Bibliothèque du jours 📙</h3>
 
 <!-- START_LIBRARY_SECTION -->
- **[AG Grid](https://www.ag-grid.com/angular-data-grid/)**: Composant de grille avancé
+ **[SharpZipLib](https://icsharpcode.github.io/SharpZipLib/)**: Bibliothèque pour manipuler les fichiers compressés.
 <!-- END_LIBRARY_SECTION -->
 </div>
 
