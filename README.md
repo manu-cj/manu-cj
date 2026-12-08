@@ -64,7 +64,7 @@
 <div align="center"><h3>Bibliothèque du jours 📙</h3>
 
 <!-- START_LIBRARY_SECTION -->
- **[SharpZipLib](https://icsharpcode.github.io/SharpZipLib/)**: Bibliothèque pour manipuler les fichiers compressés.
+ **[Wavesurfer.js](https://wavesurfer-js.org/)**: Bibliothèque pour afficher et interagir avec des formes d'onde audio
 <!-- END_LIBRARY_SECTION -->
 </div>
 
