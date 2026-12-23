@@ -64,7 +64,7 @@
 <div align="center"><h3>Bibliothèque du jours 📙</h3>
 
 <!-- START_LIBRARY_SECTION -->
- **[Hammer.js](https://hammerjs.github.io/)**: Une bibliothèque pour gérer les événements tactiles et gestuels.
+ **[Browserify](http://browserify.org/)**: Un outil pour empaqueter les modules Node.js pour le navigateur.
 <!-- END_LIBRARY_SECTION -->
 </div>
 
