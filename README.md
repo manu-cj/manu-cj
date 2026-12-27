@@ -88,7 +88,6 @@ From: 19 December 2026 - To: 26 December 2026
 Total Time: 13 hrs 5 mins
 
 Java              6 hrs 43 mins         🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   40.47 %
-Markdown          4 hrs 14 mins         🟧🟧🟧🟧🟧🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   25.54 %
 TypeScript        37 mins               🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   03.72 %
 ```
 
