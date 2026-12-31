@@ -83,12 +83,13 @@
  <!--START_SECTION:waka-->
 
 ```JavaScript, Svelte
-From: 19 December 2026 - To: 26 December 2026
+From: 23 December 2026 - To: 30 December 2026
 
-Total Time: 13 hrs 5 mins
+Total Time: 11 hrs 47 mins
 
-Java              6 hrs 43 mins         🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   40.47 %
-TypeScript        37 mins               🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   03.72 %
+Java          7 hrs 39 mins         🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   50.02 %
+TypeScript    1 hr 51 mins          🟧🟧🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   12.18 %
+SQL           11 mins               ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   01.27 %
 ```
 
 <!--END_SECTION:waka-->
