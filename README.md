@@ -64,7 +64,7 @@
 <div align="center"><h3>Bibliothèque du jours 📙</h3>
 
 <!-- START_LIBRARY_SECTION -->
- **[Konva](https://konvajs.org/)**: Une bibliothèque pour manipuler des éléments graphiques sur des canevas HTML5.
+ **[Svelte Preprocess](https://github.com/sveltejs/svelte-preprocess)**: Préprocesseur CSS et autres pour Svelte
 <!-- END_LIBRARY_SECTION -->
 </div>
 
